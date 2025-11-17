@@ -1,0 +1,144 @@
+<div id="cf-plugin">
+    <div class="block cf-plugin-block">
+        <div style="display: flex; margin: 5px 0;">
+            <label class="kintoneplugin-label">
+                <span id="container_label">{{html:terms.cf_field_title}}</span> <!-- タイトル -->
+                <span class="kintoneplugin-require"></span>
+            </label>
+        </div>
+        <div class="kintoneplugin-row">
+            <details class="field-control-settings">
+                <summary>
+                    <button class="open-details">開く</button>
+                    <span class="config-name">{{html:terms.cf_field_details_first_name}}</span>
+                    <button class="removeList" title="設定を削除">設定を削除</button>
+                </summary>
+                <div>
+                    <div class="block">
+                        <label class="kintoneplugin-label">
+                            <span id="container_label">{{html:terms.cf_field_operation}}</span>
+                            <span class="kintoneplugin-require">*</span>
+                        </label>
+                        <div class="kintoneplugin-row">{{html:terms.cf_field_operation_explanation}}</div>
+                        <div class="kintoneplugin-input-radio cf-field-type">
+                            <span class="kintoneplugin-input-radio-item radio1">
+                                <input type="radio" name="field-radio-0" value="0" id="field-radio-0" checked=""
+                                    class="field-radio">
+                                <label for="field-radio-0">{{html:terms.cf_field_column1_radio0}}</label>
+                                <!--「フィールドの非表示」のラジオボタン-->
+                            </span>
+                            <span class="kintoneplugin-input-radio-item radio2">
+                                <input type="radio" name="field-radio-0" value="1" id="field-radio-1"
+                                    class="field-radio">
+                                <label for="field-radio-1">{{html:terms.cf_field_column1_radio1}}</label>
+                                <!--「フィールドの入力不可」のラジオボタン-->
+                            </span>
+                        </div>
+                    </div>
+                    <div class="block">
+                        <label class="kintoneplugin-label">
+                            <span id="container_label">{{html:terms.cf_field_condition}}</span>
+                            <span class="kintoneplugin-require">*</span>
+                        </label>
+                        <div class="kintoneplugin-row">{{html:terms.cf_field_condition_explanation}}</div>
+                        <div class="kintoneplugin-input-radio cf-field-type">
+                            <span class="kintoneplugin-input-radio-item radio1">
+                                <input type="radio" name="field-and-or-0" value="0" id="field-and-or-0" checked="">
+                                <label for="field-and-or-0">{{html:terms.cf_field_condition_andor1}}</label>
+                                <!--「フィールドの非表示」のラジオボタン-->
+                            </span>
+                            <span class="kintoneplugin-input-radio-item radio2">
+                                <input type="radio" name="field-and-or-0" value="1" id="field-and-or-1">
+                                <label for="field-and-or-1">{{html:terms.cf_field_condition_andor2}}</label>
+                                <!--「フィールドの入力不可」のラジオボタン-->
+                            </span>
+                        </div>
+                        <table class="field-control-condition-table">
+                            <tr>
+                                <td>
+                                    <div class="kintoneplugin-select-outer">
+                                        <div class="kintoneplugin-select cf-field">
+                                            <select class="condition-field">
+                                                <option value="">条件フィールド</option>
+                                                <!--ラジオボタン、チェックボックス、複数選択、カテゴリーのフィールドのみを出力-->
+                                            </select>
+                                        </div>
+                                    </div>
+                                </td>
+                                <td>
+                                    <div class="kintoneplugin-select-outer">
+                                        <div class="kintoneplugin-select cf-field">
+                                            <select class="condition">
+                                                <option value="match">{{html:terms.cf_field_column3_option1}}</option>
+                                                <!--条件を含む-->
+                                                <option value="unmatch">{{html:terms.cf_field_column3_option2}}</option>
+                                                <!--条件を含まない-->
+                                            </select>
+                                        </div>
+                                    </div>
+                                </td>
+                                <td>
+                                    <div class="condition-value-area">
+                                    </div>
+                                </td>
+                                <td class="kintoneplugin-table-td-operation">
+                                    <button type="button" class="kintoneplugin-button-add-row-image add-condition"
+                                        title="条件を増やす"></button>
+                                    <button type="button" class="kintoneplugin-button-remove-row-image remove-condition"
+                                        title="条件を減らす"></button>
+                                </td>
+                            </tr>
+                        </table>
+                    </div>
+                    <div class="block">
+                        <label class="kintoneplugin-label">
+                            <span id="container_label">{{html:terms.cf_field_change}}</span>
+                            <span class="kintoneplugin-require">*</span>
+                            <button id="change-hint" class="change-field-help">？</button>
+                        </label>
+                        <div class="kintoneplugin-row">{{html:terms.cf_field_change_explanation1}}</div>
+                        <p>{{html:terms.cf_field_change_explanation2}}</p>
+                        <p>{{html:terms.cf_field_change_explanation3}}</p>
+                        <table class="field-change-table">
+                            <tr>
+                                <td>
+                                    <div class="kintoneplugin-select-outer">
+                                        <div class="kintoneplugin-select cf-field">
+                                            <select class="change-field">
+                                                <option value="">変更対象フィールド</option>
+                                            </select>
+                                        </div>
+                                    </div>
+                                </td>
+                                <td>
+                                    <div class="kintoneplugin-input-checkbox">
+                                        <span class="kintoneplugin-input-checkbox-item">
+                                            <input type="checkbox" name="required-0-0" value="0" id="required-0-0">
+                                            <label for="required-0-0">{{html:terms.cf_field_required}}</label>
+                                        </span>
+                                    </div>
+                                </td>
+                                <td class="kintoneplugin-table-td-operation">
+                                    <button type="button" class="kintoneplugin-button-add-row-image add-target"
+                                        title="変更フィールドを増やす"></button>
+                                    <button type="button" class="kintoneplugin-button-remove-row-image remove-target"
+                                        title="変更フィールドを減らす"></button>
+                                </td>
+                            </tr>
+                        </table>
+                    </div>
+                </div>
+                <div style="display: flex"><button class="clear">{{html:terms.cf_field_clear}}</button></div>
+            </details>
+        </div>
+        <div id="addButton">
+            <button class="kintoneplugin-button-normal addList">{{html:terms.cf_field_setting_add_button}}</button>
+        </div>
+    </div>
+    <div class="block cf-plugin-submit">
+        <button class="kintoneplugin-button-dialog-ok" id="cf-submit"
+            type="button">{{html:terms.cf_plugin_submit}}</button> <!--保存ボタン-->
+        <button class="kintoneplugin-button-dialog-cancel" id="cf-cancel"
+            type="button">{{html:terms.cf_plugin_cancel}}</button> <!--キャンセルボタン-->
+    </div>
+</div>

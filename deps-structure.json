@@ -1,0 +1,568 @@
+{
+  "modules": [
+    {
+      "source": "src/js/common/escapeHtml.js",
+      "dependencies": [],
+      "dependents": [
+        "src/js/common/index.js"
+      ],
+      "orphan": false,
+      "valid": true
+    },
+    {
+      "source": "src/js/common/index.js",
+      "dependencies": [
+        {
+          "module": "./escapeHtml.js",
+          "moduleSystem": "es6",
+          "dynamic": false,
+          "exoticallyRequired": false,
+          "dependencyTypes": [
+            "local",
+            "export"
+          ],
+          "resolved": "src/js/common/escapeHtml.js",
+          "coreModule": false,
+          "followable": true,
+          "couldNotResolve": false,
+          "matchesDoNotFollow": false,
+          "circular": false,
+          "valid": true
+        }
+      ],
+      "dependents": [
+        "src/js/config/config.js",
+        "src/js/desktop/desktop.js"
+      ],
+      "orphan": false,
+      "valid": true
+    },
+    {
+      "source": "src/js/config/config.js",
+      "dependencies": [
+        {
+          "module": "../../css/51-modern-default.css",
+          "moduleSystem": "es6",
+          "dynamic": false,
+          "exoticallyRequired": false,
+          "dependencyTypes": [
+            "local",
+            "import"
+          ],
+          "resolved": "src/css/51-modern-default.css",
+          "coreModule": false,
+          "followable": false,
+          "couldNotResolve": false,
+          "matchesDoNotFollow": false,
+          "circular": false,
+          "valid": true
+        },
+        {
+          "module": "../../css/config.css",
+          "moduleSystem": "es6",
+          "dynamic": false,
+          "exoticallyRequired": false,
+          "dependencyTypes": [
+            "local",
+            "import"
+          ],
+          "resolved": "src/css/config.css",
+          "coreModule": false,
+          "followable": false,
+          "couldNotResolve": false,
+          "matchesDoNotFollow": false,
+          "circular": false,
+          "valid": true
+        },
+        {
+          "module": "../../image/field-key-help1.png",
+          "moduleSystem": "es6",
+          "dynamic": false,
+          "exoticallyRequired": false,
+          "dependencyTypes": [
+            "local",
+            "import"
+          ],
+          "resolved": "src/image/field-key-help1.png",
+          "coreModule": false,
+          "followable": false,
+          "couldNotResolve": false,
+          "matchesDoNotFollow": false,
+          "circular": false,
+          "valid": true
+        },
+        {
+          "module": "../../image/field-key-help2.png",
+          "moduleSystem": "es6",
+          "dynamic": false,
+          "exoticallyRequired": false,
+          "dependencyTypes": [
+            "local",
+            "import"
+          ],
+          "resolved": "src/image/field-key-help2.png",
+          "coreModule": false,
+          "followable": false,
+          "couldNotResolve": false,
+          "matchesDoNotFollow": false,
+          "circular": false,
+          "valid": true
+        },
+        {
+          "module": "../../image/field-key-help3.png",
+          "moduleSystem": "es6",
+          "dynamic": false,
+          "exoticallyRequired": false,
+          "dependencyTypes": [
+            "local",
+            "import"
+          ],
+          "resolved": "src/image/field-key-help3.png",
+          "coreModule": false,
+          "followable": false,
+          "couldNotResolve": false,
+          "matchesDoNotFollow": false,
+          "circular": false,
+          "valid": true
+        },
+        {
+          "module": "../common/index.js",
+          "moduleSystem": "es6",
+          "dynamic": false,
+          "exoticallyRequired": false,
+          "dependencyTypes": [
+            "local",
+            "import"
+          ],
+          "resolved": "src/js/common/index.js",
+          "coreModule": false,
+          "followable": true,
+          "couldNotResolve": false,
+          "matchesDoNotFollow": false,
+          "circular": false,
+          "valid": true
+        }
+      ],
+      "dependents": [],
+      "orphan": false,
+      "valid": true
+    },
+    {
+      "source": "src/css/51-modern-default.css",
+      "followable": false,
+      "coreModule": false,
+      "couldNotResolve": false,
+      "matchesDoNotFollow": false,
+      "dependencyTypes": [
+        "local",
+        "import"
+      ],
+      "dependencies": [],
+      "dependents": [
+        "src/js/config/config.js",
+        "src/js/desktop/desktop.js"
+      ],
+      "orphan": false,
+      "valid": true
+    },
+    {
+      "source": "src/css/config.css",
+      "followable": false,
+      "coreModule": false,
+      "couldNotResolve": false,
+      "matchesDoNotFollow": false,
+      "dependencyTypes": [
+        "local",
+        "import"
+      ],
+      "dependencies": [],
+      "dependents": [
+        "src/js/config/config.js"
+      ],
+      "orphan": false,
+      "valid": true
+    },
+    {
+      "source": "src/image/field-key-help1.png",
+      "followable": false,
+      "coreModule": false,
+      "couldNotResolve": false,
+      "matchesDoNotFollow": false,
+      "dependencyTypes": [
+        "local",
+        "import"
+      ],
+      "dependencies": [],
+      "dependents": [
+        "src/js/config/config.js"
+      ],
+      "orphan": false,
+      "valid": true
+    },
+    {
+      "source": "src/image/field-key-help2.png",
+      "followable": false,
+      "coreModule": false,
+      "couldNotResolve": false,
+      "matchesDoNotFollow": false,
+      "dependencyTypes": [
+        "local",
+        "import"
+      ],
+      "dependencies": [],
+      "dependents": [
+        "src/js/config/config.js"
+      ],
+      "orphan": false,
+      "valid": true
+    },
+    {
+      "source": "src/image/field-key-help3.png",
+      "followable": false,
+      "coreModule": false,
+      "couldNotResolve": false,
+      "matchesDoNotFollow": false,
+      "dependencyTypes": [
+        "local",
+        "import"
+      ],
+      "dependencies": [],
+      "dependents": [
+        "src/js/config/config.js"
+      ],
+      "orphan": false,
+      "valid": true
+    },
+    {
+      "source": "src/js/desktop/desktop.js",
+      "dependencies": [
+        {
+          "module": "../../css/51-modern-default.css",
+          "moduleSystem": "es6",
+          "dynamic": false,
+          "exoticallyRequired": false,
+          "dependencyTypes": [
+            "local",
+            "import"
+          ],
+          "resolved": "src/css/51-modern-default.css",
+          "coreModule": false,
+          "followable": false,
+          "couldNotResolve": false,
+          "matchesDoNotFollow": false,
+          "circular": false,
+          "valid": true
+        },
+        {
+          "module": "../../css/desktop.css",
+          "moduleSystem": "es6",
+          "dynamic": false,
+          "exoticallyRequired": false,
+          "dependencyTypes": [
+            "local",
+            "import"
+          ],
+          "resolved": "src/css/desktop.css",
+          "coreModule": false,
+          "followable": false,
+          "couldNotResolve": false,
+          "matchesDoNotFollow": false,
+          "circular": false,
+          "valid": true
+        },
+        {
+          "module": "../common/index.js",
+          "moduleSystem": "es6",
+          "dynamic": false,
+          "exoticallyRequired": false,
+          "dependencyTypes": [
+            "local",
+            "import"
+          ],
+          "resolved": "src/js/common/index.js",
+          "coreModule": false,
+          "followable": true,
+          "couldNotResolve": false,
+          "matchesDoNotFollow": false,
+          "circular": false,
+          "valid": true
+        }
+      ],
+      "dependents": [],
+      "orphan": false,
+      "valid": true
+    },
+    {
+      "source": "src/css/desktop.css",
+      "followable": false,
+      "coreModule": false,
+      "couldNotResolve": false,
+      "matchesDoNotFollow": false,
+      "dependencyTypes": [
+        "local",
+        "import"
+      ],
+      "dependencies": [],
+      "dependents": [
+        "src/js/desktop/desktop.js"
+      ],
+      "orphan": false,
+      "valid": true
+    },
+    {
+      "source": "src/js/desktop/mobile.js",
+      "dependencies": [],
+      "dependents": [],
+      "orphan": true,
+      "valid": false,
+      "rules": [
+        {
+          "severity": "info",
+          "name": "no-orphans"
+        }
+      ]
+    },
+    {
+      "source": "src/thirdparties/jquery.min.js",
+      "dependencies": [],
+      "dependents": [],
+      "orphan": true,
+      "valid": false,
+      "rules": [
+        {
+          "severity": "info",
+          "name": "no-orphans"
+        }
+      ]
+    },
+    {
+      "source": "src/thirdparties/jsrender.min.js",
+      "dependencies": [],
+      "dependents": [],
+      "orphan": true,
+      "valid": false,
+      "rules": [
+        {
+          "severity": "info",
+          "name": "no-orphans"
+        }
+      ]
+    }
+  ],
+  "summary": {
+    "violations": [
+      {
+        "type": "module",
+        "from": "src/js/desktop/mobile.js",
+        "to": "src/js/desktop/mobile.js",
+        "rule": {
+          "severity": "info",
+          "name": "no-orphans"
+        }
+      },
+      {
+        "type": "module",
+        "from": "src/thirdparties/jquery.min.js",
+        "to": "src/thirdparties/jquery.min.js",
+        "rule": {
+          "severity": "info",
+          "name": "no-orphans"
+        }
+      },
+      {
+        "type": "module",
+        "from": "src/thirdparties/jsrender.min.js",
+        "to": "src/thirdparties/jsrender.min.js",
+        "rule": {
+          "severity": "info",
+          "name": "no-orphans"
+        }
+      }
+    ],
+    "error": 0,
+    "warn": 0,
+    "info": 3,
+    "ignore": 0,
+    "totalCruised": 13,
+    "totalDependenciesCruised": 10,
+    "optionsUsed": {
+      "baseDir": "C:\\Users\\8clouds_takai\\Desktop\\kintone\\plugin\\Lookup-Destination-Update-Plugin",
+      "cache": false,
+      "combinedDependencies": false,
+      "detectJSDocImports": false,
+      "doNotFollow": {
+        "path": "node_modules|test|tests|.*\\.test\\.js$|.*\\.spec\\.js$"
+      },
+      "enhancedResolveOptions": {
+        "exportsFields": [
+          "exports"
+        ],
+        "conditionNames": [
+          "import",
+          "require",
+          "node",
+          "default"
+        ],
+        "extensions": [
+          ".js",
+          ".jsx",
+          ".ts",
+          ".tsx",
+          ".d.ts"
+        ]
+      },
+      "exclude": {
+        "path": "node_modules|dist"
+      },
+      "exoticRequireStrings": [],
+      "externalModuleResolutionStrategy": "node_modules",
+      "metrics": false,
+      "moduleSystems": [
+        "es6",
+        "cjs",
+        "tsd",
+        "amd"
+      ],
+      "outputTo": "-",
+      "outputType": "json",
+      "preserveSymlinks": false,
+      "reporterOptions": {
+        "dot": {
+          "collapsePattern": "node_modules/[^/]+",
+          "theme": {
+            "graph": {
+              "splines": "ortho",
+              "rankdir": "TD"
+            },
+            "modules": [
+              {
+                "criteria": {
+                  "source": "^src/js"
+                },
+                "attributes": {
+                  "fillcolor": "#ccffcc"
+                }
+              }
+            ],
+            "dependencies": [
+              {
+                "criteria": {
+                  "circular": true
+                },
+                "attributes": {
+                  "color": "#ff0000",
+                  "fontcolor": "#ff0000"
+                }
+              },
+              {
+                "criteria": {
+                  "circular": true,
+                  "from": {
+                    "path": "/index\\.js$"
+                  }
+                },
+                "attributes": {
+                  "color": "#ffa500",
+                  "fontcolor": "#ffa500",
+                  "style": "dashed"
+                }
+              }
+            ]
+          }
+        },
+        "archi": {
+          "collapsePattern": "^src/js/[^/]+|node_modules/[^/]+"
+        }
+      },
+      "rulesFile": ".dependency-cruiser.js",
+      "skipAnalysisNotInRules": false,
+      "tsPreCompilationDeps": false,
+      "args": "src"
+    },
+    "ruleSetUsed": {
+      "forbidden": [
+        {
+          "name": "no-circular",
+          "severity": "warn",
+          "comment": "index.js以外のファイルでの循環依存が検出されました。",
+          "from": {
+            "pathNot": "/index\\.js$"
+          },
+          "to": {
+            "circular": true
+          },
+          "scope": "module"
+        },
+        {
+          "name": "barrel-circular",
+          "severity": "info",
+          "comment": "バレルファイル(index.js)での循環依存が検出されました。一般的には問題ありません。",
+          "from": {
+            "path": "/index\\.js$"
+          },
+          "to": {
+            "circular": true
+          },
+          "scope": "module"
+        },
+        {
+          "name": "barrel-circular-extended",
+          "severity": "info",
+          "comment": "バレルファイルを介した循環参照も許容",
+          "from": {},
+          "to": {
+            "circular": true,
+            "path": ".*index\\.js.*"
+          },
+          "scope": "module"
+        },
+        {
+          "name": "no-orphans",
+          "severity": "info",
+          "comment": "このファイルは依存関係を持っていません。",
+          "from": {
+            "orphan": true,
+            "pathNot": "node_modules|dist|\\.(json|css|scss|html|jpg|png|svg)$"
+          },
+          "to": {},
+          "scope": "module"
+        },
+        {
+          "name": "no-deprecated-core",
+          "severity": "warn",
+          "comment": "このファイルは非推奨のコアモジュールを使用しています。",
+          "from": {},
+          "to": {
+            "dependencyTypes": [
+              "core"
+            ],
+            "path": "^(punycode|domain)$"
+          },
+          "scope": "module"
+        },
+        {
+          "name": "no-deprecated",
+          "severity": "warn",
+          "comment": "このファイルは非推奨のnpmモジュールに依存しています。",
+          "from": {},
+          "to": {
+            "dependencyTypes": [
+              "deprecated"
+            ]
+          },
+          "scope": "module"
+        },
+        {
+          "name": "not-to-unresolvable",
+          "severity": "error",
+          "comment": "このモジュールは解決できないモジュールに依存しています。",
+          "from": {},
+          "to": {
+            "couldNotResolve": true
+          },
+          "scope": "module"
+        }
+      ]
+    }
+  }
+}

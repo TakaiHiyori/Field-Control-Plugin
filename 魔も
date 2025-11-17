@@ -1,0 +1,40 @@
+cd desktop\キントーン\プラグイン\field_plugin_v1.0
+kintone-plugin-packer --ppk jdjddffjakjmihdhnmhmememafnmejme.ppk contents
+
+kintone-plugin-packer --watch contents --ppk jdjddffjakjmihdhnmhmememafnmejme.ppk
+kintone-plugin-uploader --watch plugin.zip
+kintone-plugin-uploader --watch --base-url https://5uz7f776jav6.cybozu.com --username takai-h1@8clouds.co.jp --password T.t.625600  plugin.zip
+5uz7f776jav6.cybozu.com
+
+npm run build:config
+npm run build:desktop
+npm run build
+npm run build:prod
+npm run package
+npm run upload
+
+cd desktop\キントーン\プラグイン\field_plugin_v1.0\tests\configTest
+npx jest --coverage
+npx jest checkRowNumber --coverage
+npx jest setFieldDefault --coverage
+npx jest setDefault --coverage
+npx jest setDropdown --coverage
+npx jest changeDropdown --coverage
+npx jest clickAddRow --coverage
+npx jest clickRemoveRow --coverage
+npx jest getValues --coverage
+npx jest checkConfigSearchValue --coverage
+npx jest createErrorMessage --coverage
+npx jest createConfig --coverage
+npx jest clickSave --coverage
+
+cd desktop\キントーン\プラグイン\field_plugin_v1.0\tests\desktopTest
+npx jest --coverage
+npx jest changeFieldElement --coverage
+npx jest setFieldHiddon --coverage
+npx jest setFieldNotInput --coverage
+npx jest checkConditions --coverage
+npx jest startShowEditAndCreate --coverage
+npx jest checkEditOrCreateConditionFormat --coverage
+npx jest checkDetailConditionFormat --coverage
+npx jest checkSave --coverage

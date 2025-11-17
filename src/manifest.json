@@ -1,0 +1,38 @@
+{
+  "manifest_version": 1,
+  "version": "0.1.2",
+  "type": "APP",
+  "name": {
+    "ja": "フィールド制御プラグイン",
+    "en": "field control plugin"
+  },
+  "description": {
+    "ja": "条件によってフィールド制御を行うためのプラグインです。",
+    "en": "This is a plugin for controlling fields based on conditions."
+  },
+  "homepage_url": {
+    "ja": "https://8clouds-kintone.jp/field_control/",
+    "en": "https://8clouds-kintone.jp/field_control/"
+  },
+  "icon": "img/8clouds_logo1.png",
+  "desktop": {
+    "js": [
+      "js/thirdparties/jquery.min.js",
+      "dist/desktop_bundled.js"
+    ],
+    "css": []
+  },
+  "config": {
+    "html": "html/config.html",
+    "js": [
+      "js/thirdparties/jquery.min.js",
+      "https://cdnjs.cloudflare.com/ajax/libs/select2/4.0.6-rc.0/js/select2.min.js",
+      "js/thirdparties/jsrender.min.js",
+      "dist/config_bundled.js"
+    ],
+    "css": [
+      "https://cdnjs.cloudflare.com/ajax/libs/select2/4.0.6-rc.0/css/select2.min.css",
+      "dist/config_style.css"
+    ]
+  }
+}

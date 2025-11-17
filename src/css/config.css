@@ -1,0 +1,269 @@
+@charset "UTF-8";
+
+.kintoneplugin-input-radio-item label {
+    /*ラジオボタンのラベルの設定*/
+    display: inline-block;
+    /*枠内に収まるようにする*/
+    margin: 5px 0;
+    /*上下に空白を開ける*/
+}
+
+.field-control-settings:first-child {
+    /**文字条件書式と日付条件書式の1行目*/
+    display: none;
+    /**見えなくする*/
+}
+
+.kintoneplugin-select:has(select:focus),
+.kintoneplugin-select:has(select:hover) {
+    background-color: #e2f2fe;
+}
+
+button.ms-choice:focus-visible,
+button.ms-choice:hover {
+    background-color: #e2f2fe;
+
+}
+
+/* 設定を増やすボタン */
+#addButton {
+    text-align: center;
+}
+
+.addList {
+    padding: 8px 16px;
+    height: 36px;
+    margin-bottom: 10px;
+    line-height: unset;
+    font-size: 14px;
+    border-radius: 5px;
+}
+
+.addList:hover {
+    background-color: #C8D6DD;
+    box-shadow: none;
+    cursor: pointer;
+}
+
+/* ドロップダウンの見た目 */
+.field-control-settings .kintoneplugin-select-outer {
+    margin-top: 6px;
+}
+
+/* カードのスタイル */
+details.field-control-settings {
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    padding: 20px;
+    margin-bottom: 24px;
+    background-color: #fff;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+    position: relative;
+}
+
+details.field-control-settings:hover {
+    border: 1px solid #6b6b6b;
+    box-shadow: 1px 1px 2px 1px #5f5e5e;
+}
+
+summary {
+    display: flex !important;
+    font-size: x-large;
+    align-items: center;
+}
+
+summary::-webkit-details-marker {
+    display: none;
+}
+
+:root {
+    interpolate-size: allow-changewords;
+    /* height:0（数値型） → auto（文字型） のアニメーションを可能にするための指定 */
+}
+
+details[open]::details-content {
+    height: auto;
+}
+
+details>div {
+    overflow: hidden;
+}
+
+
+/* 各設定の共通 */
+/* 削除ボタン */
+.removeList {
+    background-color: rgb(231, 76, 60);
+    margin-left: auto;
+    color: white;
+    border: none;
+    padding: 6px 12px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background-color 0.2s;
+    height: 32px;
+    min-width: 60px;
+    font-size: 14px;
+}
+
+.removeList:hover {
+    background-color: rgb(192, 57, 43);
+}
+
+.block {
+    margin-bottom: 10px;
+}
+
+.kintoneplugin-row {
+    margin-bottom: 6px !important;
+}
+
+.condition-area {
+    display: flex;
+    align-items: center;
+}
+
+.arrow {
+    font-size: larger;
+    margin-right: 8px;
+    font-weight: bolder;
+}
+
+/* ヒントボタン */
+button.change-field-help {
+    border-radius: 50%;
+    border: 1px solid rgb(193, 193, 193);
+    background-color: rgb(193, 193, 193);
+    color: rgb(79, 79, 79);
+    cursor: pointer;
+    width: 18px;
+    height: 18px;
+    font-size: 12px;
+    text-align: center;
+    font-weight: bold;
+    padding: 0px;
+}
+
+/* ヒント表示 */
+div#change_hint_modal {
+    position: absolute;
+    z-index: 5;
+    max-width: 671px;
+    max-height: 46vh;
+    overflow: auto;
+    background-color: white;
+    border: 1px solid rgb(221, 221, 221);
+    border-radius: 10px;
+    padding: 8px;
+}
+
+div#change_hint_modal img {
+    max-width: 200px;
+}
+
+.hint-name span {
+    font-size: 23px;
+}
+
+.hint-body {
+    margin: 10px 0;
+}
+
+.hint-image {
+    display: flex;
+    gap: 20px;
+    margin-top: 10px;
+}
+
+div#change_hint_modal li {
+    list-style: inside;
+}
+
+.explanation {
+    list-style: none !important;
+    margin-bottom: 5px;
+    font-size: 14px;
+}
+
+.hint-exanple {
+    margin-top: 10px;
+}
+
+span.image-name {
+    font-size: small;
+}
+
+.space {
+    height: 10px;
+}
+
+span.hint-arrow {
+    padding: 10px 4px 0px 4px;
+    font-weight: bold;
+    font-size: large;
+}
+
+
+/* クリアボタン */
+.clear {
+    color: white;
+    display: block;
+    font-size: 18px;
+    background-color: #ed828d;
+    border: 1px solid #ed828d;
+    /*境界線1pxで色を設定*/
+    box-sizing: border-box;
+    /*外側のボックスの中に納まる大きさになる*/
+    padding: 0 16px;
+    /*文字は上下0px、左右16pxのところに表示される*/
+    min-width: 163px;
+    /*最大幅163px*/
+    height: 48px;
+    /*高さ48px*/
+    outline: none;
+    /*枠線なし*/
+    box-shadow: none;
+    /*影なし*/
+    text-align: center;
+    /*文字を真ん中に表示*/
+    line-height: 48px;
+    /*全体の高さ48px*/
+    margin-left: auto;
+}
+
+.clear:hover {
+    background-color: #9e3d3f;
+    box-shadow: none;
+    cursor: pointer;
+}
+
+/* 開くボタン */
+.open-details {
+    /* position: absolute; */
+    /* top: 5px;
+  right: 0px; */
+    padding: 4px 8px;
+    background-color: rgb(245, 245, 245);
+    color: rgb(102, 102, 102);
+    cursor: pointer;
+    font-weight: normal;
+    border: 1px solid rgb(221, 221, 221);
+    border-radius: 4px;
+    opacity: 0.9;
+    transition: opacity 0.2s, background-color 0.2s;
+    font-size: 14px;
+    height: auto;
+    box-shadow: rgba(0, 0, 0, 0.1) 0px 1px 2px;
+    margin-right: 20px;
+}
+
+/* disabledがtrueのoptionのスタイル */
+option[disabled="disabled"] {
+    background-color: #d5d5d5;
+}
+
+/* 設定画面上のpタグ */
+.field-control-settings p {
+    margin: 0px;
+}
